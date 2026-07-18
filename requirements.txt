@@ -1,0 +1,18 @@
+# AI Skin Specialist Requirements
+
+gradio>=5.0.0
+groq>=0.9.0
+deepgram-sdk>=3.5.0
+anthropic>=0.34.0
+
+python-dotenv>=1.0.1
+
+pillow>=10.4.0
+numpy>=1.26.4
+
+pydub>=0.25.1
+pyaudio>=0.2.14
+sounddevice>=0.4.7
+SpeechRecognition>=3.10.4
+
+path>=16.16.0
